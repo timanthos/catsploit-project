@@ -1,0 +1,8 @@
+local skibidi = skibidiToilet()
+print("script soons")
+task.wait(0.5)
+print("hehe", "soon")
+while true do
+skibidi()
+task.wait(0.5)
+end
